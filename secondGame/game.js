@@ -1,9 +1,9 @@
 class exampleScene extends Phaser.Scene {
     ball;
     preload() {
-    //     this.load.setBaseURL(
-    //   "https://mdn.github.io/shared-assets/images/examples/2D_breakout_game_Phaser",
-    // );
+        this.load.setBaseURL(
+      "https://mdn.github.io/shared-assets/images/examples/2D_breakout_game_Phaser",
+    );
         this.load.image('ball', 'img1/ball.png');
     }
 
